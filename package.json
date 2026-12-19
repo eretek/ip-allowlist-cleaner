@@ -1,0 +1,15 @@
+{
+  "name": "ip-allowlist-cleaner",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Clean up a messy list of IPs, CIDRs and ranges: remove duplicates and contained entries, fix host bits and get the shortest exact list in nginx, Apache, Cisco, iptables or ipset format.",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://siberguvenlik.eretek.com/en/tools/ip-allowlist-cleaner",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node test/run.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
